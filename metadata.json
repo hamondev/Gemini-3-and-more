@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Omni-Suite & Pizza",
+  "description": "A multi-modal AI application featuring Chat, Image Analysis, and Text-to-Speech powered by Gemini models, featuring a high-resolution pizza showcase.",
+  "requestFramePermissions": []
+}
